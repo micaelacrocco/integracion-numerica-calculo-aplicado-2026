@@ -1,0 +1,1 @@
+# integracion-numerica-calculo-aplicado-2026
